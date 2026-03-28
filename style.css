@@ -1,0 +1,13 @@
+body { font-family: 'Inter', sans-serif; }
+
+.wave-bar { width: 4px; background: linear-gradient(to top,#22d3ee,#0ea5e9); border-radius:9999px; animation:soundwave 1.2s ease-in-out infinite; }
+.playing .wave-bar { animation-play-state: running; }
+.not-playing .wave-bar { animation-play-state: paused; height:20% !important; }
+@keyframes soundwave {0%,100%{height:15%;}50%{height:100%;}}
+
+.custom-scroll::-webkit-scrollbar { width:6px; }
+.custom-scroll::-webkit-scrollbar-thumb { background:#14b8a6; border-radius:9999px; }
+
+.playlist-item { transition: all 0.2s ease; padding:8px; border-radius:8px; display:flex; align-items:center; justify-content:space-between; cursor:pointer; }
+.playlist-item:hover { background:#1e1e1e; transform:translateX(4px);}
+.active-song { background:#14b8a6/20; border-left:4px solid #14b8a6;}
